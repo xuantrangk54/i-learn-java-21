@@ -1,0 +1,26 @@
+i-learn-java-21
+├── .gitattributes
+├── .gitignore
+├── .mvn
+│   └── wrapper
+│       └── maven-wrapper.properties
+├── HELP.md
+├── mvnw
+├── mvnw.cmd
+├── pom.xml
+├── setenv.ps1
+└── src
+    ├── main
+    │   ├── java
+    │   │   └── com
+    │   │       └── ilearnjava21
+    │   │           └── ilearnjava21
+    │   │               └── Ilearnjava21Application.java
+    │   └── resources
+    │       └── application.properties
+    └── test
+        └── java
+            └── com
+                └── ilearnjava21
+                    └── ilearnjava21
+                        └── Ilearnjava21ApplicationTests.java
